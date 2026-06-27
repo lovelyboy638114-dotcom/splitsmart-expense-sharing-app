@@ -1,16 +1,129 @@
-# React + Vite
+# 💰 SplitSmart - Smart Expense Sharing App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SplitSmart is a modern expense-sharing web application developed using **React.js** for the **DevFusion Hackathon**.
 
-Currently, two official plugins are available:
+It helps friends, roommates, families, and teams manage shared expenses, split bills fairly, and simplify settlements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 👥 User Authentication
+- 👨‍👩‍👧 Group Management
+- ➕ Add Members
+- 💸 Add Expenses
+- ⚖️ Equal Expense Split
+- 📊 Expense Analytics
+- 📜 Expense History
+- 🤝 Settlement Management
+- 💾 LocalStorage Database
+- 📱 Responsive Design
+- 🎨 Modern UI
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+- React.js
+- React Router DOM
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- LocalStorage
+
+---
+
+## 📂 Project Structure
+
+```
+src
+│
+├── components
+│   ├── Navbar.jsx
+│   ├── Sidebar.jsx
+│
+├── pages
+│   ├── Login.jsx
+│   ├── Signup.jsx
+│   ├── Dashboard.jsx
+│   ├── Groups.jsx
+│   ├── GroupDetails.jsx
+│   ├── AddExpense.jsx
+│   ├── History.jsx
+│   ├── Analytics.jsx
+│   └── Settlement.jsx
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/splitsmart-expense-sharing-app.git
+```
+
+Go to project directory
+
+```bash
+cd splitsmart-expense-sharing-app
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+- Login Page
+- Signup Page
+- Dashboard
+- Group Management
+- Add Expense
+- Expense History
+- Analytics
+- Settlement
+
+---
+
+## 🎯 Future Enhancements
+
+- Firebase Authentication
+- Cloud Database (Firestore)
+- Debt Simplification Algorithm
+- UPI Payment Integration
+- PDF Export
+- CSV Export
+- Push Notifications
+- AI Expense Insights
+
+---
+
+## 👨‍💻 Developed By
+
+**Pottrivendhan**
+
+B.Tech Artificial Intelligence & Data Science
+
+DevFusion Hackathon Project
+
+---
+
+## ⭐ If you like this project
+
+Please give this repository a ⭐ on GitHub.
